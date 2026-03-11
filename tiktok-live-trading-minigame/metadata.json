@@ -1,0 +1,5 @@
+{
+  "name": "TikTok Live Trading Minigame",
+  "description": "A real-time interactive trading chart minigame for TikTok Live where viewers influence the price through chat and gifts.",
+  "requestFramePermissions": []
+}
